@@ -143,34 +143,34 @@ When you first open the app from the administration page in Shopify, you need to
 1. Navigate to the **Admin** page, using the URL.
 2. Select the **Settings** button in the bottom left of the screen.
 
-![shopify_settings_menu](/Docs/configuration/shopify_settings_menu_updated.png)
+![shopify_settings_menu](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_settings_menu_updated.png)
 
 3. Go to **Payments**
 
-![shopify_payments_menu](/Docs/configuration/shopify_payments_menu.png)
+![shopify_payments_menu](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_payments_menu.png)
 
 4. Scroll down to **Alternative Payment Methods** and do one of the following:
 - If you see AltaPay Omni, click on the **Manage** button beside it. 
 
-![shopify_manage_AltaPay_Omni](/Docs/configuration/shopify_manage_AltaPay_Omni_updated.png)
+![shopify_manage_AltaPay_Omni](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_manage_AltaPay_Omni_updated.png)
 
 - If AltaPay Omni is not displayed, select the **Choose alternative payment** button, and select AltaPay Omni from the list
 5. The account information is displayed.
 6. Key in the Shopify Shop name and AltaPay API password, and then select the payment methods that you support.
 7. Select the payment icons that you want to display with AltaPay payment method on checkout page.
 
-![shopify_selected_all_icons](/Docs/configuration/shopify_selected_all_icons.png)
+![shopify_selected_all_icons](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_selected_all_icons.png)
 
 **Note:** Maximum of 4 icons will be displayed or ‘and more’ will be displayed in the checkout.
 
-![shopify_only_four_displayed_on_checkout](/Docs/configuration/shopify_only_four_displayed_on_checkout.png)
+![shopify_only_four_displayed_on_checkout](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_only_four_displayed_on_checkout.png)
 
 8. You may choose to enable test mode by selecting the checkbox at the bottom of the screen.
 **If test mode is enabled, all transactions, including those made using the Production tab, will go to the test gateway. No actual financial transactions will take place.**
 
 If linking the account to testgateway.altapaysecure.com, then ‘TEST MODE’ must be enabled to avoid error in checkout! 
 
-![shopify_enable_test_mode](/Docs/configuration/shopify_enable_test_mode.png)
+![shopify_enable_test_mode](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_enable_test_mode.png)
 
 9. Click **Activate** when you have completed the details.
 10. Next, you need to configure the app. See [Configuring the AltaPay Omni App for Shopify](#configuring-the-altapay-omni-app-for-shopify) for more details.
@@ -198,7 +198,7 @@ Having configured the AltaPay Omni gateway, you now need to configure the app.
 6. Enter the username and password AltaPay has given to you.
 7. If you are working in the Production account, specify the AltaPay Omni-Channel URL.
 
-![shopify_gateway_config](/Docs/configuration/shopify-gateway-config.png)
+![shopify_gateway_config](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify-gateway-config.png)
 
 8. Save the details.
 9. Next, you need to configure the payment methods (terminals). See [Configuring the Payment Method terminals in the Shopify App](#configuring-the-payment-method-terminals-in-the-shopify-app) for more details.
@@ -222,14 +222,14 @@ Having configured the AltaPay Omni gateway, you now need to configure the app.
 3. Make sure that you are working in the correct tab.
 4. You will see a list of payment methods configured by AltaPay according to the agreement you have made with us.
 
-![shopify_config_pm_1](/Docs/configuration/shopify_config_pm_1.png)
+![shopify_config_pm_1](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_config_pm_1.png)
 
 The default names of the payment methods come from the title the payment method has been given by AltaPay.
 
 5. Click on a given terminal/payment method to change the configuration.
 6. The payment method details are displayed. Configure the details as required, using the notes and illustration for guidance.
 
-![shopify_config_pm_2](/Docs/configuration/shopify_config_pm_2.png)
+![shopify_config_pm_2](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_config_pm_2.png)
 
 >- Complete the details:
 
@@ -272,14 +272,14 @@ A customer telephone number is required when using Klarna.
 1. In Shopify, navigate to Settings > Checkout.
 2. Go to the <strong>Form Options</strong> section, and mark the <strong>Shipping address phone number</strong> in the checkout flow as **“Required”**.
 
-![shopify_klarna](/Docs/configuration/shopify_klarna.png)
+![shopify_klarna](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_klarna.png)
 
 ### Enable Orderlines for Klarna
 
 Order lines are required for Klarna payments. So you have to enable the "Show order details" for Klarna in Terminal settings.
 To enable the order lines, click on a Klarna terminal and scroll to the "Show order details" section, and click on the "Yes" button.
 
-![shopify_klarna_orderlines](/Docs/configuration/shopify_klarna_orderlines.png)
+![shopify_klarna_orderlines](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/shopify_klarna_orderlines.png)
 
 # Styling 
 
@@ -337,7 +337,7 @@ In the <b>Payment Form</b> page:
   
 **Display the credit card inputs by default on the terminal selection page**
 
-![shopify_klarna](/Docs/enable_cc-by_default/front_end.jpg)
+![shopify_klarna](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/enable_cc-by_default/front_end.jpg)
   
 To display the credit card inputs by default on the terminal selection page follow the below steps.
 Login to the Shopify admin section.
@@ -351,7 +351,7 @@ Login to the Shopify admin section.
 - Scroll to **Show credit card form by default** section and click on **Enable** button and **Save** the
 settings.
 
-![shopify_klarna](/Docs/enable_cc-by_default/enable_cc_by_default.jpg)
+![shopify_klarna](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/enable_cc-by_default/enable_cc_by_default.jpg)
   
 > Note: Existing merchants need to perform the below step to load
 > the new elements on the payment page.
@@ -359,7 +359,7 @@ settings.
   
 - Scroll bottom of the **Settings** page and click on **Reset HTML to default** and then click **Save**.
   
-![shopify_klarna](/Docs/enable_cc-by_default/reset_html.jpg)
+![shopify_klarna](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/enable_cc-by_default/reset_html.jpg)
 
 # Using the AltaPay Omni app for Shopify
 
@@ -379,7 +379,7 @@ If the credit should go on a card that the customer has used on an order, but th
 >  
 > There are two tabs; **Production** and **Test**. Make sure you are working in the correct one.
 
-![shopify_credit](/Docs/use_plugin/shopify_credit.png)
+![shopify_credit](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/shopify_credit.png)
 
 4. Key in the email address.
 5. Click on <b>Lookup credit cards.</b>
@@ -387,12 +387,12 @@ If the credit should go on a card that the customer has used on an order, but th
 7. Verify which card the customer wishes to credit.
 8. Select the relevant payment method, enter a description and the amount to credit.
 
-![shopify_credit_complete](/Docs/use_plugin/shopify_credit_complete.png)
+![shopify_credit_complete](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/shopify_credit_complete.png)
 
 9. Click <b>Credit customer.</b>
 10. A new window with a payment form will be opened, prefilled with the credit card details related to the selected credit card. You must still ask the customer for the CVC/CVV2 for security reasons. The link to the payment form will be shown in the app as well, in case you have disabled pop-up windows.
 
-![when_the_email_address_has_2](/Docs/use_plugin/when_the_email_address_has_2.png)
+![when_the_email_address_has_2](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/when_the_email_address_has_2.png)
 
 Making the credit via AltaPay’s payment form means that you as a merchant do not need to be PCI compliant.
 
@@ -404,7 +404,7 @@ If the customer has not placed an order in your shop before, or wants to use a c
 2. Select <b>Apps</b> in the left hand pane, and then <b>AltaPay Omni Gateway.</b>
 3. Then go to the <b>Credit Customer</b> screen.
 
-![shopify_credit](/Docs/use_plugin/shopify_credit.png)
+![shopify_credit](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/shopify_credit.png)
 
 >**Notes**
 > 
@@ -423,7 +423,7 @@ In the Settings, you can configure whether you want a given order to be verified
 2. Select **Apps** in the left hand pane, and then **AltaPay Omni Gateway**.
 3. In the **Settings** section, choose whether you want to enable/disable the verification.
 
-![shopify_settings_verify_order](/Docs/use_plugin/shopify_settings_verify_order.png)
+![shopify_settings_verify_order](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/shopify_settings_verify_order.png)
 
 > Note:
 _There are two tabs; **Production** and **Test**. Make sure you are working in the correct one._
@@ -443,7 +443,7 @@ The customer can use the link to the payment form to enter their payment details
 
 5. Navigate to the <b>Verify card</b> page.
 
-![shopify_verify_card](/Docs/use_plugin/shopify_verify_card.png)
+![shopify_verify_card](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/shopify_verify_card.png)
 
 6. Specify the customer email, and the terminal/payment method.
 7. Click on Send **verify card link**.
@@ -472,7 +472,7 @@ The query can either be made by the account identifier (gift card number), or by
 5. Navigate to the Query by id page.
 6. Complete the details, specifying the relevant payment method, the card number of the gift card, and the gift card provider.
 
-![when_the_email_address_has_6](/Docs/use_plugin/when_the_email_address_has_6.png)
+![when_the_email_address_has_6](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/when_the_email_address_has_6.png)
 
 Click on <b>Lookup amount</b> to display the remaining balance.
 
@@ -488,7 +488,7 @@ To query by gift card token, select the relevant payment method in the **Termina
 4. Navigate to the **Query by id** page.
 5. Complete the details, specifying the relevant payment method, and the gift card token.
 
-![when_the_email_address_has_7](/Docs/use_plugin/when_the_email_address_has_7.png)
+![when_the_email_address_has_7](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/use_plugin/when_the_email_address_has_7.png)
 
 6. Click on **Lookup amount** to display the remaining balance.
 
@@ -504,7 +504,7 @@ You can view details on payments in the Shopify app, including payment method, f
 You can change the information that you see by clicking on **Edit** and updating the details.
 6. For more detailed information, use the transaction ID to search for the transaction in the Merchant Information Interface.
 7. If your agreement with AltaPay includes a gift card payment method, you can enable customers to query the remaining amount of their gift card. In order to do this, you must:
--	Enable the gift card option on the given terminal - see [Configuring the payment methods (terminals)](https://docs.google.com/document/d/1E3Gbdpp2LVoT2Bvl8fEnhEvj-illN0msvizJpNjs27U/edit#heading=h.t53ej0y6yaf7?ts=5dc125cb) for more information.
+-	Enable the gift card option on the given terminal - see [Configuring the payment methods (terminals)](https:/https://github.com/AltaPay/plugin-shopify/blob/main/Docs.google.com/document/d/1E3Gbdpp2LVoT2Bvl8fEnhEvj-illN0msvizJpNjs27U/edit#heading=h.t53ej0y6yaf7?ts=5dc125cb) for more information.
 -	Insert a piece of code in your Shopify theme code. Which code to insert depends on which theme you are using, but an example of the code can be seen in [Editing Shopify Theme Code](#editing-shopify-theme-code)
 
 # Environments
@@ -518,7 +518,7 @@ If you want to test the gateway in the test environment and switch to the produc
 >2. Scroll down to **Alternative payment methods**.
 >3. Click **Manage** where it says “AltaPay Omni is active”.
 
-![shopify_altve_pm](/Docs/switching_bw_test_and_producrtion_env/shopify_altve_pm.jpg)
+![shopify_altve_pm](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/switching_bw_test_and_producrtion_env/shopify_altve_pm.jpg)
 
 > **Tips**
 > 
@@ -533,7 +533,7 @@ In order to place an order and pay with the AltaPay Omni-Channel test gateway, y
 >2. Scroll down to **Alternative payment methods**.
 >3. Click **Manage** where it says “AltaPay Omni is active”.
 
-![shopify_altve_pm](/Docs/making_a_test_order/shopify_altve_pm.jpg)
+![shopify_altve_pm](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/making_a_test_order/shopify_altve_pm.jpg)
 
 > **Tips**
 > 
