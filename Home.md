@@ -26,7 +26,9 @@ Installing these apps will enable the web shop to handle payments through AltaPa
  - [Installation Links](#installation-links)
   
     * [App with Multiple Payment Options](#app-with-multiple-payment-options)
+    * [Individual app for Card Payments](#individual-app-for-card-payments)
     * [Individual app for MobilePay](#individual-app-for-mobilepay)
+    * [Individual app for Vipps](#individual-app-for-vipps)
 
  - [Configuration](#configuration) 
   
@@ -83,10 +85,22 @@ You can install the apps directly using the below respective installation links:
   https://accounts.shopify.com/store-login?redirect=settings%2Fpayments%2Falternative-providers%2F1059191
   ```
 
+* ### Individual app for Card Payments
+
+  ```
+  https://accounts.shopify.com/store-login?redirect=settings%2Fpayments%2Falternative-providers%2F25133057
+  ```
+
 * ### Individual app for MobilePay
 
   ```
   https://accounts.shopify.com/store-login?redirect=settings%2Fpayments%2Falternative-providers%2F20381697
+  ```
+
+* ### Individual app for Vipps
+
+  ```
+  https://accounts.shopify.com/store-login?redirect=settings%2Fpayments%2Falternative-providers%2F25657345
   ```
 
 # Configuration
