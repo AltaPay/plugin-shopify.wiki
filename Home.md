@@ -110,7 +110,7 @@ Below are sections that include the sample screenshots of each app type.
 
     ![shopify_settings_menu](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/app_types/multi_app_checkout.jpg)
 
-    ![checkout](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/checkout.jpg)
+    ![checkout](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/checkout_style/checkout.png)
 
   * ### Individual Payment option App
 
