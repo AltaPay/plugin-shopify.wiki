@@ -389,6 +389,10 @@ By default, the Shopify payment ID is used as the reconciliation identifier on A
 
 By default, the Shopify payment ID is used as the reconciliation identifier on AltaPay. If you want to use the Shopify order ID as the reconciliation identifier, please follow the steps below.
 
+> **Note**
+>
+> This option is supported by all apps except the `Embedded Card` app. If you want to set Unique ID as the reconciliation identifier, please follow section [Set Unique ID as reconciliation identifier](#set-unique-id-as-reconciliation-identifier)
+
 #### Create Order creation webhook
 
 1. Navigate to the **Admin** page, using the URL.
