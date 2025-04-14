@@ -97,7 +97,8 @@ be provided by AltaPay.
     * Terminal
     * Gateway
 
-> **Note**
+> **Note:** 
+> * If the API user credentials have not yet been created, refer to the [Creating a New API User](#creating-a-new-api-user) section for step-by-step instructions.
 >
 > For the successful installation and configuration:
 > * Make sure that the browser cookies are enabled.
@@ -459,6 +460,27 @@ By default, the Shopify payment ID is used as the reconciliation identifier on A
     10. Enter **Webhooks secret**. You can copy this value by navigating to **Settings** > **Notifications** > **Webhooks** and copying the value where it says "Your webhooks will be signed with".
 
     ![recon_settings](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/configuration/recon_settings.png)
+
+## Creating a New API User
+
+To create a new API user in your AltaPay account, please follow these steps:
+
+- Log in to your AltaPay account.
+- From the left menu, navigate to **Settings** > **API Keys**.
+
+    ![api_keys](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/api_user/api_keys.png)
+    
+- Click on the **Create New API Key** button from top right corner.
+- Fill in the required fields:
+    - **Your current password**  
+    - **Username**  
+    - **Password**  
+    - **Assign Shops**
+    
+    ![create_api_key](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/api_user/create_api_key.png)
+- After entering the details, click **Create**.
+
+The new credentials can now be used as the API Username and API Password in the Gateway Account Configuration section.
 
 ## Styling 
 
