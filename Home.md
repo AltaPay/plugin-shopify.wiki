@@ -601,6 +601,10 @@ settings.
 
   ![checkout](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/checkout_style/checkout.png)
 
+- Frontend view with `Checkout v2` style
+
+  ![checkout_v2](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/checkout_style/checkout_v2.png)
+
 - Frontend view with `Legacy` style
 
   ![shopify_klarna](https://github.com/AltaPay/plugin-shopify/blob/main/Docs/checkout_style/legacy.png)
